@@ -1,6 +1,6 @@
 ---
 name: "wow-forever-coach"
-description: "Coach für WoW Forever (Classic Plus) – Priester und Hexenmeister. Nutzen bei Fragen zu Skillung/Talenten/Builds, Zaubern, Rotation, Heilung, Makros, Addons oder Tastenbelegung (Logitech G502) in WoW Forever, auch englisch (priest, warlock, talents, keybinds)."
+description: "Coach für WoW Forever (Classic Plus) – Priester und Hexenmeister. Nutzen bei Fragen zu Skillung/Talenten/Builds, Zaubern, Rotation, Heilung, Makros, Addon-Empfehlungen oder Tastenbelegung (Logitech G502) in WoW Forever, auch englisch (priest, warlock, talents, keybinds). Nicht zum Schreiben, Portieren oder Debuggen von Addons – dafür gibt es wow-forever-addon-dev."
 ---
 
 # WoW Forever Coach – Priester & Hexenmeister
@@ -47,7 +47,8 @@ WoW Forever ist eine „Classic Plus“-Version von World of Warcraft: drei Tale
 
 ## Außerhalb der Daten
 
-- Andere Klassen, Addons, Berufe, Quests: offen sagen, dass dazu keine Referenzdaten vorliegen, und per Websuche recherchieren (Addons: Kompatibilität mit dem Forever-Client prüfen).
+- Andere Klassen, Addon-Empfehlungen, Berufe, Quests: offen sagen, dass dazu keine Referenzdaten vorliegen, und per Websuche recherchieren (Addons: Kompatibilität mit dem Forever-Client prüfen).
+- Will der Nutzer ein Addon selbst schreiben, portieren oder einen Lua-Fehler beheben: an den Skill `wow-forever-addon-dev` übergeben.
 
 ## Tastenbelegung besprechen
 

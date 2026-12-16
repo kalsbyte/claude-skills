@@ -1,7 +1,7 @@
 {
   "name": "wow-forever",
   "description": "Skills für WoW Forever (Classic Plus): Coach für Priester und Hexenmeister (Talente, Zauber, Rotation, Makros, Tastenbelegung) und Addon-Entwicklung (Lua, TOC, Secret Values, Portierung).",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "author": {
     "name": "kalsbyte"
   }
