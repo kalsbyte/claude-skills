@@ -10,9 +10,9 @@
       "description": "Skills für Home Assistant und Smart Home"
     },
     {
-      "name": "wow-forever-coach",
-      "source": "./plugins/wow-forever-coach",
-      "description": "Coach für WoW Forever (Classic Plus) – Priester und Hexenmeister"
+      "name": "wow-forever",
+      "source": "./plugins/wow-forever",
+      "description": "Skills für WoW Forever (Classic Plus): Coach für Priester und Hexenmeister"
     }
   ]
 }

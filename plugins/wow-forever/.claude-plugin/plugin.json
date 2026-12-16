@@ -1,0 +1,8 @@
+{
+  "name": "wow-forever",
+  "description": "Skills für WoW Forever (Classic Plus). Enthält den Coach für Priester und Hexenmeister: Talente, Zauber, Rotation, Heilung, Makros und Tastenbelegung (Logitech G502).",
+  "version": "2.0.0",
+  "author": {
+    "name": "kalsbyte"
+  }
+}
