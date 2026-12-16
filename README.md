@@ -7,6 +7,7 @@ Meine Skills für [Claude Code](https://claude.com/claude-code), gebündelt als 
 | Plugin | Inhalt | Skills |
 |---|---|---|
 | `smart-home` | Home Assistant und Smart Home | `ha-automation` |
+| `wow-forever-coach` | WoW Forever (Classic Plus): Priester und Hexenmeister – Talente, Zauber, Rotation, Makros, G502-Tastenbelegung | `wow-forever-coach` |
 
 ## Installation
 
@@ -15,7 +16,10 @@ In Claude Code:
 ```
 /plugin marketplace add kalsbyte/claude-skills
 /plugin install smart-home@kalsbyte
+/plugin install wow-forever-coach@kalsbyte
 ```
+
+Beim WoW-Coach am besten danach `references/spieler-profil.md` mit deinen Charakteren ausfüllen. Sonst fragt der Coach im Gespräch nach.
 
 ## Aufbau
 
