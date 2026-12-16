@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: MeinAddon
+## Notes: Template addon for WoW Forever
+## Notes-deDE: Vorlage für ein WoW-Forever-Addon
+## Author: DeinName
+## Version: 0.1.0
+## Category: Interface Enhancements
+## IconTexture: Interface\Icons\INV_Misc_QuestionMark
+## SavedVariables: MeinAddonDB
+## SavedVariablesPerCharacter: MeinAddonCharDB
+## AddonCompartmentFunc: MeinAddon_OnCompartmentClick
+
+Locales\enUS.lua
+Locales\deDE.lua
+Core.lua
+Options.lua

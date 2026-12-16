@@ -7,7 +7,7 @@ Meine Skills für [Claude Code](https://claude.com/claude-code), gebündelt als 
 | Plugin | Inhalt | Skills |
 |---|---|---|
 | `smart-home` | Home Assistant und Smart Home | `ha-automation` |
-| `wow-forever` | WoW Forever (Classic Plus): Priester und Hexenmeister – Talente, Zauber, Rotation, Makros, G502-Tastenbelegung | `wow-forever-coach` |
+| `wow-forever` | WoW Forever (Classic Plus): Coach für Priester und Hexenmeister sowie Addon-Entwicklung mit Vorlage und Prüfskript | `wow-forever-coach`, `wow-forever-addon-dev` |
 
 ## Installation
 
