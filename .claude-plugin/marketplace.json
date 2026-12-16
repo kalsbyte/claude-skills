@@ -1,0 +1,13 @@
+{
+  "name": "kalsbyte",
+  "owner": {
+    "name": "kalsbyte"
+  },
+  "plugins": [
+    {
+      "name": "smart-home",
+      "source": "./plugins/smart-home",
+      "description": "Skills für Home Assistant und Smart Home"
+    }
+  ]
+}

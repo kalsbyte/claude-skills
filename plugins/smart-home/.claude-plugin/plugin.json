@@ -1,0 +1,8 @@
+{
+  "name": "smart-home",
+  "description": "Skills für Home Assistant und Smart Home",
+  "version": "0.1.0",
+  "author": {
+    "name": "kalsbyte"
+  }
+}
